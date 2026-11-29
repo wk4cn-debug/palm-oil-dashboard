@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "dashboard_generated_at": "2026-11-29T00:46:49+08:00",
-  "actual_collected_at": "2026-11-29T00:46:43+08:00",
+  "dashboard_generated_at": "2026-11-29T16:29:06+08:00",
+  "actual_collected_at": "2026-11-29T16:28:58+08:00",
   "trade_date": "2026-11-29",
   "market_status": "采集异常",
   "abnormal_items": [
