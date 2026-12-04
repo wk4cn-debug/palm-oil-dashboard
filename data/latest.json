@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "dashboard_generated_at": "2026-12-03T18:05:27+08:00",
-  "actual_collected_at": "2026-12-03T18:05:17+08:00",
-  "trade_date": "2026-12-03",
+  "dashboard_generated_at": "2026-12-04T09:53:06+08:00",
+  "actual_collected_at": "2026-12-04T09:52:59+08:00",
+  "trade_date": "2026-12-04",
   "market_status": "采集异常",
   "abnormal_items": [
     "DCE 棕榈油 P 采集异常且无历史有效数据",
