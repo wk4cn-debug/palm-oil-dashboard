@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "dashboard_generated_at": "2026-12-17T14:59:48+08:00",
-  "actual_collected_at": "2026-12-17T14:59:18+08:00",
+  "dashboard_generated_at": "2026-12-17T22:59:43+08:00",
+  "actual_collected_at": "2026-12-17T22:59:36+08:00",
   "trade_date": "2026-12-17",
   "market_status": "采集异常",
   "abnormal_items": [
@@ -22,7 +22,7 @@
       "quote_time": null,
       "trade_date": null,
       "source": null,
-      "source_note": "首次采集失败：新浪日K获取失败 symbol=P0: HTTPSConnectionPool(host='stock.finance.sina.com.cn', port=443): Read timed out. (read timeout=25)",
+      "source_note": "首次采集失败：新浪日K获取失败 symbol=P0: None",
       "status": "采集异常",
       "history": [],
       "future_contracts": [
